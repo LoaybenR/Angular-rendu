@@ -42,4 +42,5 @@ export class ListCof {
     return this.list.filter(conf => conf.title.toLowerCase().includes(this.searchTitle.toLowerCase()));
   }
 
+
 }
